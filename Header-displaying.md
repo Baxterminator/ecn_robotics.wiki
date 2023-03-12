@@ -30,8 +30,8 @@ Here is the code for the example image:
 from robot_analysis.display import print_header
 
 print_header(txt=[
-				  "2R Robot groups identification script",
-				  "Code by Côte Geoffrey - 2023"
+	"2R Robot groups identification script",
+	"Code by Côte Geoffrey - 2023"
 ])
 
 # ... the rest of you program ...

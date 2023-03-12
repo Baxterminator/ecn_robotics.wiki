@@ -33,9 +33,9 @@ from robot_analysis.display import print_matrix
 M = ... # Define your matrix here
 
 print_matrix(matrix=M,
-			 name="Obs ER",
-			xaxis=["zz1", "mx1", "m1", "Ia1", "zz2", "mx2", "m2", "Ia2", "Fs1", "o1", "Fv1", "Fs2", "o2", "Fv2"],
-			yaxis=[f"i" in range(1, 15)]
+	name="Obs ER",
+	xaxis=["zz1", "mx1", "m1", "Ia1", "zz2", "mx2", "m2", "Ia2", "Fs1", "o1", "Fv1", "Fs2", "o2", "Fv2"],
+	yaxis=[f"i" in range(1, 15)]
 )
 
 # ... the rest of you program ...

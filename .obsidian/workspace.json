@@ -43,7 +43,8 @@
               }
             }
           }
-        ]
+        ],
+        "currentTab": 2
       }
     ],
     "direction": "vertical"
@@ -109,7 +110,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "Matrix-displaying.md",
+                "file": "Header-displaying.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -126,7 +127,7 @@
             "state": {
               "type": "outgoing-link",
               "state": {
-                "file": "Matrix-displaying.md",
+                "file": "Header-displaying.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               }
@@ -149,7 +150,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "Matrix-displaying.md"
+                "file": "Header-displaying.md"
               }
             }
           }
@@ -170,10 +171,10 @@
       "command-palette:Open command palette": false
     }
   },
-  "active": "8359a0d7dd0758eb",
+  "active": "1bc95c71e5950ecf",
   "lastOpenFiles": [
-    "Header-displaying.md",
     "Matrix-displaying.md",
+    "Header-displaying.md",
     "Home.md",
     "_Sidebar.md",
     "_Footer.md",
