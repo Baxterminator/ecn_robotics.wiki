@@ -1,5 +1,6 @@
 This package provide several function for printing elements. This page describe the function to used for header display in the output terminal.
 
+![header](https://user-images.githubusercontent.com/58667575/224541911-0a690ded-6e85-4f26-8a2e-f9fc8efdf761.png)
 
 This function is located in the _display_ module. To import this function please use:
 
