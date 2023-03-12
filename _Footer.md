@@ -1,7 +1,4 @@
-Wiki Menu :
 | Category | Pages |
 |:---------:|:------- |
 | Display | [Matrix](https://github.com/Baxterminator/robot_analysis/wiki/Matrix-displaying) |
 | Math | [Reduced Row Echelon Form](https://github.com/Baxterminator/robot_analysis/wiki/Reduced-Row-Echelon-Form) |
-
-By [Meltwin](https://github.com/Meltwin) for [ECN Robotics](https://github.com/CentraleNantesRobotics) - 2023
