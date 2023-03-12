@@ -13,7 +13,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Header-displaying.md",
+                "file": "Matrix-displaying.md",
                 "mode": "source",
                 "source": false
               }
@@ -37,14 +37,13 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Home.md",
+                "file": "Header-displaying.md",
                 "mode": "source",
                 "source": false
               }
             }
           }
-        ],
-        "currentTab": 1
+        ]
       }
     ],
     "direction": "vertical"
@@ -110,7 +109,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "_Sidebar.md",
+                "file": "Matrix-displaying.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -127,7 +126,7 @@
             "state": {
               "type": "outgoing-link",
               "state": {
-                "file": "_Sidebar.md",
+                "file": "Matrix-displaying.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               }
@@ -150,7 +149,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "_Sidebar.md"
+                "file": "Matrix-displaying.md"
               }
             }
           }
@@ -171,13 +170,13 @@
       "command-palette:Open command palette": false
     }
   },
-  "active": "ab32bed6c86e2aa4",
+  "active": "8359a0d7dd0758eb",
   "lastOpenFiles": [
-    "Home.md",
     "Header-displaying.md",
+    "Matrix-displaying.md",
+    "Home.md",
     "_Sidebar.md",
     "_Footer.md",
-    "Matrix-displaying.md",
     "Display/Matrix displaying.md",
     "Reduced Row Echelon Form.md",
     "Display",
