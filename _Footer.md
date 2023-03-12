@@ -1,4 +1,4 @@
 | Category | Pages |
 |:---------:|:------- |
-| Display | [Matrix](https://github.com/Baxterminator/robot_analysis/wiki/Matrix-displaying) |
+| Display | [Matrix](https://github.com/Baxterminator/robot_analysis/wiki/Matrix-displaying) · [Header](https://github.com/Baxterminator/robot_analysis/wiki/Header-displaying)|
 | Math | [Reduced Row Echelon Form](https://github.com/Baxterminator/robot_analysis/wiki/Reduced-Row-Echelon-Form) |

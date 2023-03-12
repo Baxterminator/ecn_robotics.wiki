@@ -1,0 +1,23 @@
+This package provide several function for printing elements. This page describe the function to used for header display in the output terminal.
+
+
+This function is located in the _display_ module. To import this function please use:
+
+```python
+from robot_analysis.display import print_header
+```
+
+## Function signature
+
+```python
+print_header(txt: str or list, width: int = 120) -> None
+```
+
+### Parameters
+- **txt** _< string | list >_ : the text to print
+	- if a string is given, it will print a single line
+	- if a list is given, each element will be print on a new line
+- **width** _< int >_ : the width of the whole header in pixel
+
+### Results
+- None

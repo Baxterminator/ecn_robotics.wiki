@@ -6,5 +6,6 @@
 
 # Display
 - [Matrix](https://github.com/Baxterminator/robot_analysis/wiki/Matrix-displaying)
+- [Header](https://github.com/Baxterminator/robot_analysis/wiki/Header-displaying)
 
 By [Meltwin](https://github.com/Meltwin) for [ECN Robotics](https://github.com/CentraleNantesRobotics) - 2023
