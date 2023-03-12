@@ -1,4 +1,4 @@
-Welcome to the robot_analysis Python package.
+Welcome to the **robot_analysis** Python package.
 
 This package's aim is to provide users with some missing utilitary functions while analysing data from their robots.
 
@@ -9,4 +9,4 @@ This package's aim is to provide users with some missing utilitary functions whi
 - ### Display
 	- [Matrix](https://github.com/Baxterminator/robot_analysis/wiki/Matrix-displaying)
 	- [Headers](https://github.com/Baxterminator/robot_analysis/wiki/Header-displaying)
-	- [Choices]()
+	- [Choices](https://github.com/Baxterminator/robot_analysis/wiki/Choice-displayin)
