@@ -6,7 +6,7 @@ This package provide several function for printing elements. This page describe 
 This function is located in the _display_ module. To import this function please use:
 
 ```python
-from robot_analysis.display import print_matrix
+from ecn_robotics.display import print_matrix
 ```
 
 ## Function signature
@@ -28,7 +28,7 @@ print_matrix(matrix: np.ndarray, xaxis: list = None, yaxis: list = None, name: s
 ## Example
 Here is the code for the example image:
 ```python
-from robot_analysis.display import print_matrix
+from ecn_robotics.display import print_matrix
 
 M = ... # Define your matrix here
 

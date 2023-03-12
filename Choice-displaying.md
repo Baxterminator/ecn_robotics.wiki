@@ -8,7 +8,7 @@ This package provide several function for printing elements. This page describe 
 This function is located in the _display_ module. To import this function please use:
 
 ```python
-from robot_analysis.display import print_choices
+from ecn_robotics.display import print_choices
 ```
 
 ## Function signature
@@ -26,7 +26,7 @@ print_choices(choices: dict) -> int
 ## Example
 Here is the code for the example image:
 ```python
-from robot_analysis.display import print_choices
+from ecn_robotics.display import print_choices
 
 r_value = print_choices({
 	1: "Random position, velocity and acceleration",

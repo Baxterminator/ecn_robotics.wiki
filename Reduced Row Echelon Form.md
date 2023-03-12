@@ -3,7 +3,7 @@ This package provide a function to compute the reduced row echelon form of a mat
 It's located in the _math_ module. To import this function please use:
 
 ```python
-from robot_analysis.math import ech_red
+from ecn_robotics.math import ech_red
 ```
 
 ## Function signature

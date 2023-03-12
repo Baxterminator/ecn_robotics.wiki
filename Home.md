@@ -1,4 +1,4 @@
-Welcome to the **robot_analysis** Python package.
+Welcome to the **ecn_robotics** Python package.
 
 This package's aim is to provide users with some missing utilitary functions while analysing data from their robots.
 

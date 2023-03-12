@@ -6,7 +6,7 @@ This package provide several function for printing elements. This page describe 
 This function is located in the _display_ module. To import this function please use:
 
 ```python
-from robot_analysis.display import print_header
+from ecn_robotics.display import print_header
 ```
 
 ## Function signature
@@ -27,7 +27,7 @@ print_header(txt: str or list, width: int = 120) -> None
 ## Example
 Here is the code for the example image:
 ```python
-from robot_analysis.display import print_header
+from ecn_robotics.display import print_header
 
 print_header(txt=[
 	"2R Robot groups identification script",
