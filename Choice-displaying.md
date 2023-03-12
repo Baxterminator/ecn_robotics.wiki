@@ -1,6 +1,8 @@
 This package provide several function for printing elements. This page describe the function to used for choice display in the output terminal.
 
-![header](https://user-images.githubusercontent.com/58667575/224541911-0a690ded-6e85-4f26-8a2e-f9fc8efdf761.png)
+<p align="center" style="padding-bottom:0; margin-bottom: 0;">
+<img src="https://user-images.githubusercontent.com/58667575/224542708-97f0583b-e594-4618-bc36-2390a9a27f63.png" alt="choices"/>
+</p>
 <p align="center" style="color: #999999; margin: 0; padding: 0;">Example of a header<br> See <a href="#Example">below</a> for the code</p>
 
 This function is located in the _display_ module. To import this function please use:
