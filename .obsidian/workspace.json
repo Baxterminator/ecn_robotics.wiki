@@ -25,7 +25,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Choice-displaying.md",
+                "file": "_Sidebar.md",
                 "mode": "source",
                 "source": false
               }
@@ -98,7 +98,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "Choice-displaying.md",
+                "file": "_Sidebar.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -115,7 +115,7 @@
             "state": {
               "type": "outgoing-link",
               "state": {
-                "file": "Choice-displaying.md",
+                "file": "_Sidebar.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               }
@@ -138,7 +138,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "Choice-displaying.md"
+                "file": "_Sidebar.md"
               }
             }
           }
@@ -159,11 +159,11 @@
       "command-palette:Open command palette": false
     }
   },
-  "active": "88a9e8136a0cd060",
+  "active": "7cd777227cf4945c",
   "lastOpenFiles": [
     "Home.md",
-    "_Footer.md",
     "Choice-displaying.md",
+    "_Footer.md",
     "_Sidebar.md",
     "Header-displaying.md",
     "Matrix-displaying.md",

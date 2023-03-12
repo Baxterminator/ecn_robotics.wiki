@@ -1,5 +1,5 @@
 # Home
-- [Home](https://github.com/Baxterminator/robot_analysis/wiki/Matrix-displaying)
+- [Home](https://github.com/Baxterminator/robot_analysis/wiki/)
 
 # Math
 - [Reduced Row Echelon Form](https://github.com/Baxterminator/robot_analysis/wiki/Reduced-Row-Echelon-Form)
