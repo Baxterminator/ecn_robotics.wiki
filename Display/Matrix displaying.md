@@ -1,6 +1,6 @@
 This package provide several function for printing elements. This page describe the function to used for matrix display in the output terminal.
 
-This function is located in the _display_ module.To import this function please use:
+This function is located in the _display_ module. To import this function please use:
 
 ```python
 from robot_analysis.display import print_matrix
