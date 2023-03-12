@@ -29,8 +29,15 @@ Here is the code for the example image:
 from robot_analysis.display import print_choices
 
 r_value = print_choices({
-	1: 
+	1: "Random position, velocity and acceleration",
+	2: "Sinusoid position",
+	6: "Noised Sinusoid position (no filtering)",
+	7: "Noised Sinusoid position (butterworth)",
+	10: "Real values from file"
 })
+
+# If the user entered 4 for example, 
+# then r_value = 7
 
 # ... the rest of you program ...
 ```
