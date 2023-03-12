@@ -5,7 +5,7 @@ This package's aim is to provide users with some missing utilitary functions whi
 ## Summary
 
 - ### Math
-	- [Reduced Row Echelon Form computation]()
+	- [Reduced Row Echelon Form computation](https://github.com/Baxterminator/robot_analysis/wiki/Reduced-Row-Echelon-Form)
 - ### Display
 	- [Matrix]()
 	- [Headers]()
