@@ -1,5 +1,7 @@
 This package provide several function for printing elements. This page describe the function to used for matrix display in the output terminal.
 
+![integ_obs](https://user-images.githubusercontent.com/58667575/224541506-0794ac8f-d021-46d0-a70f-612470b31143.png)
+
 This function is located in the _display_ module. To import this function please use:
 
 ```python
