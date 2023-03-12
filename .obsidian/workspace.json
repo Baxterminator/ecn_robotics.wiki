@@ -18,8 +18,21 @@
                 "source": false
               }
             }
+          },
+          {
+            "id": "101aabfbd408d658",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Display/Matrix displaying.md",
+                "mode": "source",
+                "source": false
+              }
+            }
           }
-        ]
+        ],
+        "currentTab": 1
       }
     ],
     "direction": "vertical"
@@ -85,7 +98,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "Math/Reduced Row Echelon Form.md",
+                "file": "Display/Matrix displaying.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -102,7 +115,7 @@
             "state": {
               "type": "outgoing-link",
               "state": {
-                "file": "Math/Reduced Row Echelon Form.md",
+                "file": "Display/Matrix displaying.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               }
@@ -125,7 +138,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "Math/Reduced Row Echelon Form.md"
+                "file": "Display/Matrix displaying.md"
               }
             }
           }
@@ -146,11 +159,13 @@
       "command-palette:Open command palette": false
     }
   },
-  "active": "50ddc204ad8850db",
+  "active": "101aabfbd408d658",
   "lastOpenFiles": [
+    "Math/Reduced Row Echelon Form.md",
+    "Display/Matrix displaying.md",
+    "Display",
     "Home.md",
     "().md",
-    "Math/Reduced Row Echelon Form.md",
     "Math"
   ]
 }

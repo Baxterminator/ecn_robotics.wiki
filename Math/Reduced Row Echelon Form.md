@@ -13,8 +13,8 @@ ech_red(matrix: np.ndarray, show_step=False) -> numpy.ndarray
 ```
 
 ### Parameters
-- **matrix** _<np.ndarray>_: a ndarray instance that represent the matrix the computation will be based on
-- **show_step** _<\boolean>_: whether the steps of the computation should be printed to the output
+- **matrix** _< np.ndarray >_ : a ndarray instance that represent the matrix the computation will be based on
+- **show_step** _< boolean >_ : whether the steps of the computation should be printed to the output
 
 ### Results
-- _<np.ndarray>_: a ndarray instance representing the corresponding reduced row echelon form of the given matrix
+- _< np.ndarray >_ : a ndarray instance representing the corresponding reduced row echelon form of the given matrix
